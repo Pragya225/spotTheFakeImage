@@ -1,15 +1,3 @@
-"""
-predict.py
-----------
-Usage:
-    python predict.py some_image.jpg
-    -> prints a single float in [0, 1]:  0 = real photo, 1 = photo of a screen
-
-Loads the trained pipeline (model.joblib, produced by train.py), extracts the
-same handcrafted feature vector used at training time, and prints the
-screen-recapture probability.
-"""
-
 import sys
 import time
 
